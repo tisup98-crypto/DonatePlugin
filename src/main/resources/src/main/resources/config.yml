@@ -1,0 +1,25 @@
+ranks:
+  Воин:
+    price: 99
+    duration-days: 30
+    salary: 50
+    salary-cooldown-minutes: 60
+    permissions:
+      - myserver.warrior
+  Странник:
+    price: 199
+    duration-days: 30
+    salary: 120
+    salary-cooldown-minutes: 60
+    permissions:
+      - myserver.warrior
+      - myserver.wanderer
+  Лорд:
+    price: 399
+    duration-days: 30
+    salary: 250
+    salary-cooldown-minutes: 60
+    permissions:
+      - myserver.warrior
+      - myserver.wanderer
+      - myserver.lord
