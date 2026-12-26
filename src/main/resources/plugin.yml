@@ -1,0 +1,9 @@
+name: DonatePlugin
+main: ru.example.donate.DonatePlugin
+version: 1.0.0
+api: ["1.0.0"]
+author: you
+permissions:
+  donate.admin:
+    description: Доступ к донат-командам
+    default: op
